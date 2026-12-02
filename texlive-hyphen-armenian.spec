@@ -3,10 +3,10 @@
 
 Name:		texlive-%{tl_name}
 Version:	%{tl_revision}
-Release:	2
+Release:	3
 Summary:	Armenian hyphenation patterns.
 Group:		Publishing
-URL:		https://www.ctan.org/pkg/hyphen-armenian
+URL:		https://tug.org/texlive/
 License:	LPPL
 Source0:	https://mirrors.ctan.org/systems/texlive/tlnet/archive/hyphen-armenian.r%{tl_revision}.tar.xz
 Source1:	https://mirrors.ctan.org/systems/texlive/tlnet/archive/hyphen-armenian.source.r%{tl_revision}.tar.xz
